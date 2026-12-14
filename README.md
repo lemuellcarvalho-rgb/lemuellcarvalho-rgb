@@ -1,16 +1,13 @@
-## Hi there 👋
+# Lemuel Carvalho
 
-<!--
-**lemuellcarvalho-rgb/lemuellcarvalho-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor full stack (MEI) no Pará. Construo plataformas de crédito, gestão imobiliária e automação com IA para pequenas e médias empresas.
 
-Here are some ideas to get you started:
+## Projetos
+- **AproveCRED** — análise de crédito e qualificação de leads via WhatsApp · [aprovecred.com.br](https://aprovecred.com.br)
+- **Habitar** — gestão de processos de correspondente imobiliário Caixa
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+React · TypeScript · Supabase (PostgreSQL, Edge Functions, RLS) · Lovable · integrações WhatsApp
+
+## Princípios
+SOLID · LGPD by design · segurança em camadas (RLS, HMAC, rate limiting)
